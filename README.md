@@ -9,7 +9,7 @@ Every other copy (Figma, the claude.ai design system, each repo's `DESIGN.md`, `
 
 ```bash
 npm i github:Ekinoxis-evm/brand          # latest
-npm i github:Ekinoxis-evm/brand#v0.1.6   # pinned (recommended)
+npm i github:Ekinoxis-evm/brand#v0.1.7   # pinned (recommended)
 ```
 
 ```js
@@ -29,7 +29,7 @@ import brand from '@ekinoxis/brand';
 brand['color-equinox-cyan']; // '#8ff5ff'
 ```
 
-Logos, social avatars, fonts and imagery are available at `@ekinoxis/brand/logos/…`, `/social/…`, `/fonts/…` and `/imagery/…`. The package ships TypeScript types: the default export is typed with every token name.
+Logos, social avatars, fonts and imagery are available at `@ekinoxis/brand/logos/…`, `/social/…`, `/fonts/…` and `/imagery/{message,scene,mood}/…` (with `imagery/higgsfield.json` listing each Higgsfield image and its prompt). The package ships TypeScript types: the default export is typed with every token name.
 
 ## Change a token
 
@@ -116,12 +116,30 @@ Every logo comes in five tones, and each one ships as both an SVG and a PNG: `lo
 
 ## Imagery
 
-Two jobs, never mixed:
+Three jobs, never mixed:
 
-- **Message: cyan-lit objects on near-black** (`imagery/message/`: `metodo-*`, `control-*`). Use these for blocks that carry a point. One object, half in shadow, lit cyan from one side.
-- **Mood: liquid backgrounds** (`imagery/mood/`: `metal`, `fog`, `horizon`, `horizon.mp4`). Use these as atmosphere only, behind a hero or section. They never carry a message.
+- **Message: one object that carries the point** (`imagery/message/`). Cyan-lit objects on near-black, half in shadow, lit from one side: a vault, a key, a chip, a maze with one lit path. Use them for blocks that make a point.
+- **Scene: the place or the person, as context** (`imagery/scene/`). Data centers, the Earth at night, a trader seen from behind, a classroom at night. People only from behind or in silhouette, never a recognizable face.
+- **Mood: atmosphere only** (`imagery/mood/`: `metal`, `fog`, `horizon`, `horizon.mp4`, `glow`, `rays`, `waves`). Behind a hero or a section. They never carry a message.
 
-Every image follows the same rules: a dark half and a lit half, cyan light, and no text, logos or faces.
+Every image follows the same rules: a dark half and a lit half, one teal-cyan light, desaturated, and no text, logos or faces. Never use the same image twice on one page or in one video.
+
+**Don't.** Generic backgrounds of glowing dots joined by lines, dotted decorative lines, glowing "hologram" padlocks used as filler, warm or full-color stock photos.
+
+### Making new images (Higgsfield)
+
+Images are made on our Higgsfield Plus plan. Every Higgsfield image in this repo is listed in `imagery/higgsfield.json` with its model, date, Higgsfield id and the exact prompt, so it can be remade or varied.
+
+- **Model:** GPT Image 2.6, 5:4 for web and reel panels (4:5 or 9:16 when the format needs it).
+- **Base prompt:** "Cinematic low-key photograph of <one object or place>, single thin teal-cyan light from one side, deep black background, desaturated, shallow depth of field, film grain, <lens>. No text, no logos." For mood images: "Pure atmosphere background, deep black with <soft teal light: glow, rays, waves>…, no objects, no text."
+- **Quality:** generate on higgsfield.ai with the plan's Unlimited button (2K, 2240×1792). Through the MCP each image costs credits and comes out at 1120×896 (most of the current set; `source_size` in the index). Remake a 1120px image at 2K before using it full-screen.
+- **Add one:** export webp, at most 1600px on the long side, quality 80, into the right job folder, and add its entry to `imagery/higgsfield.json`. Video: Seedance, from one of these stills as the first frame, 5 s, silent, nearly still camera, no cuts, no particles or flares.
+
+## Icons and third-party logos
+
+- **Icons:** Phosphor only, in the duotone style: a cyan line with a 20% cyan fill. Never mix icon sets, never draw icons by hand, never use emoji as icons.
+- **Other brands' logos** (a partner, an exchange, an AI model): always the official logo in its own colors, never recolored, never a monochrome icon set version, never cut out by hand. Dark-ink logos use their white version.
+- **Glass tiles:** a logo or icon sits on a dark glass tile: translucent dark fill with a backdrop blur, a faint highlight at the top, a 1px `hairline` border, two cyan corner ticks (top-left and bottom-right) and a soft shadow. Square corners, like everything else. Wordmarks get wide tiles. Never a flat white or light chip.
 
 ## Voice
 
@@ -136,9 +154,9 @@ The same in Spanish and English.
 
 | Copy | Status |
 |---|---|
-| `company/ekinoxisweb` | On this package (v0.1.5), live |
+| `company/ekinoxisweb` | On this package (v0.1.6), live. Bump to v0.1.7 to get the new imagery |
 | `company/ekinoxisweb/public/brand/` | Synced from this package by `npm run brand:sync` |
-| `marketing/design-system`, `marketing/DESIGN.md` | Blue, with 12/20px corners. To be pointed at this package (amber is now a brand token) |
+| `marketing` (`remotion/`, `produccion/ads/`, `DESIGN.md`) | On this package (v0.1.7) since 25 Nov: colors and corners come from here. `marketing/DESIGN.md` keeps only marketing rules (reels, covers, captions). `marketing/design-system/` is the old blue kit, kept as history |
 | `company/design-system` | Stale (blue, 25 Aug, no git). Retire |
-| claude.ai design system `Cwh4Z8bwcXScrE91H4rtT3` | Synced to v0.1.5. Legacy files inside are marked as history |
-| Figma [Ekinoxis Brand](https://www.figma.com/design/HpSpJntFKFAHG1AEZS4my4) | Synced to v0.1.5 (variables, text styles, 20 logo components) |
+| claude.ai design system `Cwh4Z8bwcXScrE91H4rtT3` | Tokens synced to v0.1.5 (v0.1.6 and v0.1.7 change no tokens). Imagery from v0.1.7 not added yet |
+| Figma [Ekinoxis Brand](https://www.figma.com/design/HpSpJntFKFAHG1AEZS4my4) | Tokens synced to v0.1.5 (variables, text styles, 20 logo components). Imagery from v0.1.7 not added yet |
