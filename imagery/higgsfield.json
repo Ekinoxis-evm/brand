@@ -3,8 +3,8 @@
     "file": "imagery/message/two-buttons.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -19,8 +19,8 @@
     "file": "imagery/message/cracked-safe.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -35,8 +35,8 @@
     "file": "imagery/message/key-and-robot-hand.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -51,8 +51,8 @@
     "file": "imagery/message/approve-signature.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -67,8 +67,8 @@
     "file": "imagery/message/maze-path.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -83,8 +83,8 @@
     "file": "imagery/message/padlock-on-phone.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -99,8 +99,8 @@
     "file": "imagery/message/speedometer.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -115,8 +115,8 @@
     "file": "imagery/message/two-brains.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -131,8 +131,8 @@
     "file": "imagery/message/box-at-gate.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -147,8 +147,8 @@
     "file": "imagery/message/control-lights.webp",
     "job": "message",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -163,216 +163,242 @@
     "file": "imagery/message/security-key.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "2ea8e0e3-c7c6-47ac-a075-321905fb4dcc",
-    "prompt": "Cinematic macro photograph of a generic hardware security key (small USB-C key) being plugged into a dark laptop port, fingertip visible, one tiny teal-cyan indicator light on the key, deep black background, hard side light, shallow depth of field, desaturated, film grain. No brand, no text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "24722f45-f1df-4209-ba3d-de902ea4ecba",
+    "prompt": "Cinematic macro photograph of a generic hardware security key (small USB-C key) being plugged into a dark laptop port, fingertip visible, one tiny teal-cyan indicator light on the key, deep black background, hard side light, shallow depth of field, desaturated, film grain. No brand, no text, no logos.",
+    "previous_higgsfield_id": "2ea8e0e3-c7c6-47ac-a075-321905fb4dcc",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/hardware-wallet.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "508ec04a-ee34-4c52-8155-e725247638c3",
-    "prompt": "Cinematic low-key product photograph of a generic matte black hardware crypto wallet device lying on dark slate stone, small blank screen dark, one hard side light, thin teal-cyan edge highlight, deep black background, shallow depth of field, desaturated, film grain. No brand, no logos, no text on screen."
+    "date": "2026-12-12",
+    "higgsfield_id": "7752be49-e0da-4418-abe0-6390b9f1261d",
+    "prompt": "Cinematic low-key product photograph of a generic matte black hardware crypto wallet device lying on dark slate stone, small blank screen dark, one hard side light, thin teal-cyan edge highlight, deep black background, shallow depth of field, desaturated, film grain. No brand, no logos, no text on screen.",
+    "previous_higgsfield_id": "508ec04a-ee34-4c52-8155-e725247638c3",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/vault-door.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "101377da-0ba2-458a-847c-7e827eb344c5",
-    "prompt": "Cinematic low-key photograph of a massive round steel bank vault door, closed, machined brushed metal bolts, a single hard key light from above left, thin teal-cyan reflection along the edge, deep black surroundings, desaturated, film grain, 50mm. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "6a8cf506-779f-44d7-b97f-e5c113d3c01c",
+    "prompt": "Cinematic low-key photograph of a massive round steel bank vault door, closed, machined brushed metal bolts, a single hard key light from above left, thin teal-cyan reflection along the edge, deep black surroundings, desaturated, film grain, 50mm. No text, no logos.",
+    "previous_higgsfield_id": "101377da-0ba2-458a-847c-7e827eb344c5",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/network-cables.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "7440124b-6048-4f07-8d56-94e773469ffb",
-    "prompt": "Cinematic macro photograph of bundled fiber optic cables plugged into a dark network switch, a few connectors with tiny teal-cyan light, rest in deep shadow, shallow depth of field, desaturated, film grain, 100mm macro. No text, no logos, no readable labels."
+    "date": "2026-12-12",
+    "higgsfield_id": "47482d3b-8ac3-4b1e-89da-660ceb4ea7a3",
+    "prompt": "Cinematic macro photograph of bundled fiber optic cables plugged into a dark network switch, a few connectors with tiny teal-cyan light, rest in deep shadow, shallow depth of field, desaturated, film grain, 100mm macro. No text, no logos, no readable labels.",
+    "previous_higgsfield_id": "7440124b-6048-4f07-8d56-94e773469ffb",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/ai-chip.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "46507048-6a8c-481c-9f74-b7adeb43a886",
-    "prompt": "Cinematic low-key macro photograph of an AI accelerator chip on a dark circuit board, brushed metal heat spreader, fine traces catching a single thin teal-cyan rim light, deep black background, desaturated, shallow depth of field, subtle film grain, 85mm lens. No text, no logos, no readable markings."
+    "date": "2026-12-12",
+    "higgsfield_id": "29920715-a464-42ab-a7d7-7c1575d8cd01",
+    "prompt": "Cinematic low-key macro photograph of an AI accelerator chip on a dark circuit board, brushed metal heat spreader, fine traces catching a single thin teal-cyan rim light, deep black background, desaturated, shallow depth of field, subtle film grain, 85mm lens. No text, no logos, no readable markings.",
+    "previous_higgsfield_id": "46507048-6a8c-481c-9f74-b7adeb43a886",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/key-and-laptop.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "cc54287d-f147-488f-9709-3cc9179b8dd4",
-    "prompt": "Cinematic low-key macro photograph, a single modern metal key lying on a dark desk next to a laptop keyboard, soft teal cyan rim light along its edge, deep black background, desaturated, shallow depth of field, film grain. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "23499aa0-e064-44ae-baac-c7dfad2adeb4",
+    "prompt": "Cinematic low-key macro photograph, a single modern metal key lying on a dark desk next to a laptop keyboard, soft teal cyan rim light along its edge, deep black background, desaturated, shallow depth of field, film grain. No text, no logos.",
+    "previous_higgsfield_id": "cc54287d-f147-488f-9709-3cc9179b8dd4",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/security-key-gold.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "5d98b25e-f1b4-4f8c-ad75-d08e54341bbc",
-    "prompt": "Cinematic low-key macro photograph, a small hardware security key with a gold touch contact plugged into the USB-C port of a laptop on a dark desk, tiny light on the key glowing, soft teal cyan light, deep black background, desaturated, shallow depth of field, film grain. No text, no logos, no brand marks."
+    "date": "2026-12-12",
+    "higgsfield_id": "ebd0f2bf-6ec5-4891-a136-59823168e9c9",
+    "prompt": "Cinematic low-key macro photograph, a small hardware security key with a gold touch contact plugged into the USB-C port of a laptop on a dark desk, tiny light on the key glowing, soft teal cyan light, deep black background, desaturated, shallow depth of field, film grain. No text, no logos, no brand marks.",
+    "previous_higgsfield_id": "5d98b25e-f1b4-4f8c-ad75-d08e54341bbc",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/balance-scale.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "1799873e-8e79-4388-9818-7c9b229bd313",
-    "prompt": "Cinematic low-key photograph, an old brass balance scale on a dark desk, slightly tilted, soft teal cyan rim light, deep black background, desaturated, shallow depth of field, film grain, representing personal risk profile. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "54382978-683a-4c80-b4a7-e5a62f86508b",
+    "prompt": "Cinematic low-key photograph, an old brass balance scale on a dark desk, slightly tilted, soft teal cyan rim light, deep black background, desaturated, shallow depth of field, film grain, representing personal risk profile. No text, no logos.",
+    "previous_higgsfield_id": "1799873e-8e79-4388-9818-7c9b229bd313",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/coin-jars.webp",
     "job": "message",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "b931d4f8-49a0-4116-9e55-216b97f00e0c",
-    "prompt": "Cinematic low-key photograph, close-up of hands placing coins into several separate small glass jars lined up on a dark wooden table, each jar with a few coins, deep black background, soft teal cyan light from above left, desaturated, shallow depth of field, film grain. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "57ceb04a-944c-4a17-847c-048a8dd85ccc",
+    "prompt": "Cinematic low-key photograph, close-up of hands placing coins into several separate small glass jars lined up on a dark wooden table, each jar with a few coins, deep black background, soft teal cyan light from above left, desaturated, shallow depth of field, film grain. No text, no logos.",
+    "previous_higgsfield_id": "b931d4f8-49a0-4116-9e55-216b97f00e0c",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/bank-to-chip.webp",
     "job": "message",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-24",
-    "higgsfield_id": "dd4853da-21e9-44e5-be3b-a102fa95fb8d",
-    "prompt": "Abstract 3D scene on a deep black background: a glowing cyan light path travels from a small classical bank building with columns at the bottom left, through a floating glowing coin in the middle, up to a futuristic glowing microchip at the top right. Teal and cyan neon light, subtle reflections, isometric, minimal, premium. Large empty dark space at the top for a headline. No text, no numbers, no letters, no logos, no brand marks."
+    "date": "2026-12-12",
+    "higgsfield_id": "0405cccb-ce7c-4a68-b9fd-3e958144392a",
+    "prompt": "Abstract 3D scene on a deep black background: a glowing cyan light path travels from a small classical bank building with columns at the bottom left, through a floating glowing coin in the middle, up to a futuristic glowing microchip at the top right. Teal and cyan neon light, subtle reflections, isometric, minimal, premium. Large empty dark space at the top for a headline. No text, no numbers, no letters, no logos, no brand marks.",
+    "previous_higgsfield_id": "dd4853da-21e9-44e5-be3b-a102fa95fb8d",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/doorway-of-light.webp",
     "job": "message",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-23",
-    "higgsfield_id": "ee91528a-12f8-44ec-b05c-386769a1e7cf",
-    "prompt": "Minimal premium 3D render, calm and precise. A tall narrow doorway of cold electric cyan light (#8FF5FF) stands at the end of a dark minimal architectural space, its light spilling as one clean line across a polished dark floor toward the viewer. The left half of the scene is in deep shadow, the right half softly lit. Near-black blue background (#060F16). Large empty dark area in the upper half for a headline. No text, no letters, no numbers, no logos, no faces, no people, no neon clutter. Sharp, cinematic, high-end tech brand."
+    "date": "2026-12-12",
+    "higgsfield_id": "9f0d7266-7c8c-4b04-a156-7cb5479ba561",
+    "prompt": "Minimal premium 3D render, calm and precise. A tall narrow doorway of cold electric cyan light (#8FF5FF) stands at the end of a dark minimal architectural space, its light spilling as one clean line across a polished dark floor toward the viewer. The left half of the scene is in deep shadow, the right half softly lit. Near-black neutral graphite background (#0A0A0A). Large empty dark area in the upper half for a headline. No text, no letters, no numbers, no logos, no faces, no people, no neon clutter. Sharp, cinematic, high-end tech brand.",
+    "previous_higgsfield_id": "ee91528a-12f8-44ec-b05c-386769a1e7cf",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/vault-and-wallet.webp",
     "job": "message",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-23",
-    "higgsfield_id": "680db5eb-c817-4bb4-a7c3-a5bde17d16bf",
-    "prompt": "Minimal premium 3D render, calm and precise. Two small objects side by side in the lower third of the frame on a dark reflective floor: on the left a closed steel vault door detail in deep shadow, on the right an open hand-sized hardware crypto wallet device lit by cold electric cyan light (#8FF5FF). A thin line of cyan light runs along the floor between them. Near-black blue background (#060F16). The top 60 percent of the frame is empty dark space for text. No text, no letters, no numbers, no logos, no faces, no coins, no charts, no neon clutter. Sharp, cinematic, high-end tech brand."
+    "date": "2026-12-12",
+    "higgsfield_id": "401aab08-6802-4433-aea8-491d8403d1de",
+    "prompt": "Minimal premium 3D render, calm and precise. Two small objects side by side in the lower third of the frame on a dark reflective floor: on the left a closed steel vault door detail in deep shadow, on the right an open hand-sized hardware crypto wallet device lit by cold electric cyan light (#8FF5FF). A thin line of cyan light runs along the floor between them. Near-black neutral graphite background (#0A0A0A). The top 60 percent of the frame is empty dark space for text. No text, no letters, no numbers, no logos, no faces, no coins, no charts, no neon clutter. Sharp, cinematic, high-end tech brand.",
+    "previous_higgsfield_id": "680db5eb-c817-4bb4-a7c3-a5bde17d16bf",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/message/glass-slab.webp",
     "job": "message",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-23",
-    "higgsfield_id": "ebaf49fd-388b-404d-8935-6e63252f6271",
-    "prompt": "Minimal premium 3D render, editorial and calm. A thin polished black glass slab, like a share certificate turned into a digital token, floats slightly tilted in the lower half of the frame. Its left half sits in deep shadow, its right half catches a cold electric cyan light (#8FF5FF), split cleanly along a vertical axis like an equinox. Behind it, one thin horizontal line of cyan light runs across the horizon. Near-black blue background (#060F16), soft falloff, subtle reflections. The top 45 percent of the frame is empty dark space for a headline. No text, no letters, no numbers, no logos, no faces, no coins, no charts, no neon clutter. Sharp, cinematic, high-end tech brand."
+    "date": "2026-12-12",
+    "higgsfield_id": "3a1bdeee-c462-4072-9ca1-254b405a4a31",
+    "prompt": "Minimal premium 3D render, editorial and calm. A thin polished black glass slab, like a share certificate turned into a digital token, floats slightly tilted in the lower half of the frame. Its left half sits in deep shadow, its right half catches a cold electric cyan light (#8FF5FF), split cleanly along a vertical axis like an equinox. Behind it, one thin horizontal line of cyan light runs across the horizon. Near-black neutral graphite background (#0A0A0A), soft falloff, subtle reflections. The top 45 percent of the frame is empty dark space for a headline. No text, no letters, no numbers, no logos, no faces, no coins, no charts, no neon clutter. Sharp, cinematic, high-end tech brand.",
+    "previous_higgsfield_id": "ebaf49fd-388b-404d-8935-6e63252f6271",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/quantum-computer.webp",
     "job": "scene",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -387,8 +413,8 @@
     "file": "imagery/scene/classroom-night.webp",
     "job": "scene",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -403,8 +429,8 @@
     "file": "imagery/scene/office-night.webp",
     "job": "scene",
     "size": [
-      1600,
-      1280
+      2240,
+      1792
     ],
     "source_size": [
       2240,
@@ -419,208 +445,234 @@
     "file": "imagery/scene/laptop-alone.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "0c3120f7-1ab2-4b6e-9ff6-b965196e5e84",
-    "prompt": "Cinematic low-key photograph of an open laptop alone on a desk in a dark empty room, the screen completely blank and dimly glowing, a feeling that everything was erased, cool teal-cyan cast, long shadows, desaturated, film grain, 35mm. No logos, no text."
+    "date": "2026-12-12",
+    "higgsfield_id": "8d0ef8d2-e8e7-46a1-9d23-124963f73fcb",
+    "prompt": "Cinematic low-key photograph of an open laptop alone on a desk in a dark empty room, the screen completely blank and dimly glowing, a feeling that everything was erased, cool teal-cyan cast, long shadows, desaturated, film grain, 35mm. No logos, no text.",
+    "previous_higgsfield_id": "0c3120f7-1ab2-4b6e-9ff6-b965196e5e84",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/earth-night.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "ba082ddc-ab14-4e8e-a433-064a4e89e235",
-    "prompt": "Photorealistic view of Earth at night from low orbit, city lights of the Americas glowing, thin atmosphere line with faint teal glow at the horizon, deep black space, realistic, cinematic, desaturated. No text, no labels."
+    "date": "2026-12-12",
+    "higgsfield_id": "c0c234b7-a1dc-4c3d-9436-26b312e93ee9",
+    "prompt": "Photorealistic view of Earth at night from low orbit, city lights of the Americas glowing, thin atmosphere line with faint teal glow at the horizon, deep black space, realistic, cinematic, desaturated. No text, no labels.",
+    "previous_higgsfield_id": "ba082ddc-ab14-4e8e-a433-064a4e89e235",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/datacenter-aisle.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "05797244-7cd7-4997-b779-159786b0a76b",
-    "prompt": "Cinematic low-key photograph of a long AI data center aisle, black server racks receding into darkness, a few tiny status lights, one cool teal-cyan light source at the far end, haze, symmetrical one-point perspective, long lens compression, desaturated, film grain. No people, no text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "fe0d15f4-379b-4dd0-b98f-dbc52c103b64",
+    "prompt": "Cinematic low-key photograph of a long AI data center aisle, black server racks receding into darkness, a few tiny status lights, one cool teal-cyan light source at the far end, haze, symmetrical one-point perspective, long lens compression, desaturated, film grain. No people, no text, no logos.",
+    "previous_higgsfield_id": "05797244-7cd7-4997-b779-159786b0a76b",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/trader-night.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-12-07",
-    "higgsfield_id": "339da79e-e965-42f6-b87c-10f67237d457",
-    "prompt": "Cinematic low-key photograph from behind a person sitting at a desk at night facing three monitors with blurred abstract candlestick charts, room dark, faces not visible, screen glow in cool teal tones, out-of-focus details so nothing is readable, desaturated, film grain, 35mm. No readable text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "12261593-a3c9-4520-a4ce-94ca300bb906",
+    "prompt": "Cinematic low-key photograph from behind a person sitting at a desk at night facing three monitors with blurred abstract candlestick charts, room dark, faces not visible, screen glow in cool teal tones, out-of-focus details so nothing is readable, desaturated, film grain, 35mm. No readable text, no logos.",
+    "previous_higgsfield_id": "339da79e-e965-42f6-b87c-10f67237d457",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/server-room.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "dd596937-eaf8-461d-b743-35561a6d1114",
-    "prompt": "Cinematic low-key photograph of a dark modern server room aisle, rows of server racks with small blinking lights, a single teal cyan light beam, deep black background, desaturated, shallow depth of field, film grain. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "bcf3ed69-d1d4-4238-bfa4-2bf866b79c64",
+    "prompt": "Cinematic low-key photograph of a dark modern server room aisle, rows of server racks with small blinking lights, a single teal cyan light beam, deep black background, desaturated, shallow depth of field, film grain. No text, no logos.",
+    "previous_higgsfield_id": "dd596937-eaf8-461d-b743-35561a6d1114",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/globe-attacks.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "b87abf53-4924-465d-8995-3213dc80e21f",
-    "prompt": "Cinematic low-key image of a dark earth globe seen from space at night, thin glowing teal cyan attack arcs flying between cities, a few red pulses, deep black background, desaturated, film grain, minimal and elegant. No text, no logos."
+    "date": "2026-12-12",
+    "higgsfield_id": "37b90870-18e9-407c-be57-9d5fa46efb37",
+    "prompt": "Cinematic low-key image of a dark earth globe seen from space at night, thin glowing teal cyan attack arcs flying between cities, a few red pulses, deep black background, desaturated, film grain, minimal and elegant. No text, no logos.",
+    "previous_higgsfield_id": "b87abf53-4924-465d-8995-3213dc80e21f",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/speaker-stage.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "d272b571-750d-41a5-a70d-502e7f0c1e7a",
-    "prompt": "Cinematic low-key photograph, silhouette of a speaker on a dark stage under a single spotlight, audience heads in the foreground out of focus, public figure mood, soft teal cyan light haze, deep black background, desaturated, film grain. No text, no logos, no recognizable face."
+    "date": "2026-12-12",
+    "higgsfield_id": "31593ad2-4e3e-4965-9bca-d52a8ac4211c",
+    "prompt": "Cinematic low-key photograph, silhouette of a speaker on a dark stage under a single spotlight, audience heads in the foreground out of focus, public figure mood, soft teal cyan light haze, deep black background, desaturated, film grain. No text, no logos, no recognizable face.",
+    "previous_higgsfield_id": "d272b571-750d-41a5-a70d-502e7f0c1e7a",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/hands-typing.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "1413d707-131b-4b6a-9fc9-43a23920a2a3",
-    "prompt": "Cinematic low-key photograph, anonymous hands typing on a laptop keyboard in a dark room at night, the screen glow reflecting, sense of a cyberattack in progress, soft teal cyan rim light, deep black background, desaturated, shallow depth of field, film grain. No text, no logos, no readable screen."
+    "date": "2026-12-12",
+    "higgsfield_id": "5da5e3f3-50e2-466d-ae04-ae1b9300aed4",
+    "prompt": "Cinematic low-key photograph, anonymous hands typing on a laptop keyboard in a dark room at night, the screen glow reflecting, sense of a cyberattack in progress, soft teal cyan rim light, deep black background, desaturated, shallow depth of field, film grain. No text, no logos, no readable screen.",
+    "previous_higgsfield_id": "1413d707-131b-4b6a-9fc9-43a23920a2a3",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/radar-hangar.webp",
     "job": "scene",
     "size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "source_size": [
-      1120,
-      896
+      2240,
+      1792
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-29",
-    "higgsfield_id": "002962a6-b843-4bfe-ac27-0bbea781d977",
-    "prompt": "Cinematic low-key photograph, silhouette of a military radar dish and an aircraft in a dark hangar at night, defense industry, soft teal cyan light, deep black background, desaturated, film grain, no people, no weapons pointed, calm industrial mood. No text, no logos, no flags."
+    "date": "2026-12-12",
+    "higgsfield_id": "8ab97786-cd9c-4285-a26c-b0600d6a9fe8",
+    "prompt": "Cinematic low-key photograph, silhouette of a military radar dish and an aircraft in a dark hangar at night, defense industry, soft teal cyan light, deep black background, desaturated, film grain, no people, no weapons pointed, calm industrial mood. No text, no logos, no flags.",
+    "previous_higgsfield_id": "002962a6-b843-4bfe-ac27-0bbea781d977",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/scene/orbital-datacenter.webp",
     "job": "scene",
     "size": [
-      1024,
-      1024
+      2048,
+      2048
     ],
     "source_size": [
-      1024,
-      1024
+      2048,
+      2048
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-26",
-    "higgsfield_id": "b6a36ec2-a9e0-434e-9c9c-0e7d9d55b50d",
-    "prompt": "Cinematic photo, dark night scene: a large orbital AI data center module floating in low Earth orbit above the curved Earth, glowing teal-cyan server light lines inside translucent panels, a few small satellites nearby, deep black space, subtle teal rim light, photorealistic, high detail, no text, no logos, moody and premium, matches a dark tech brand palette"
+    "date": "2026-12-12",
+    "higgsfield_id": "14a8a666-4e58-44df-a63c-5962e832adc6",
+    "prompt": "Cinematic photo, dark night scene: a large orbital AI data center module floating in low Earth orbit above the curved Earth, glowing teal-cyan server light lines inside translucent panels, a few small satellites nearby, deep black space, subtle teal rim light, photorealistic, high detail, no text, no logos, moody and premium, matches a dark tech brand palette",
+    "previous_higgsfield_id": "b6a36ec2-a9e0-434e-9c9c-0e7d9d55b50d",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/mood/glow.webp",
     "job": "mood",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-24",
-    "higgsfield_id": "bcb85e02-b50c-499f-8423-e44a208afa4d",
-    "prompt": "Pure atmosphere background, deep black with a soft teal glow rising from the bottom like distant city light through fog, very subtle gradient, faint grain, cinematic and premium. No objects, no people, no buildings, no shapes, no text, no letters, no logos. Mostly dark, calm, lots of empty space."
+    "date": "2026-12-12",
+    "higgsfield_id": "c83ed823-69c7-486f-8931-8a2ca676c02b",
+    "prompt": "Pure atmosphere background, deep black with a soft teal glow rising from the bottom like distant city light through fog, very subtle gradient, faint grain, cinematic and premium. No objects, no people, no buildings, no shapes, no text, no letters, no logos. Mostly dark, calm, lots of empty space.",
+    "previous_higgsfield_id": "bcb85e02-b50c-499f-8423-e44a208afa4d",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/mood/rays.webp",
     "job": "mood",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-24",
-    "higgsfield_id": "a3710845-7793-4f25-9628-f8ee44684393",
-    "prompt": "Pure atmosphere background, deep black with soft volumetric cyan and teal light rays falling diagonally from the top right corner, faint haze, subtle film grain, cinematic and premium. No objects, no people, no shapes, no text, no letters, no logos. Mostly dark, calm, lots of empty space."
+    "date": "2026-12-12",
+    "higgsfield_id": "f9122b5b-d23c-4a28-b95a-9b18bda19f98",
+    "prompt": "Pure atmosphere background, deep black with soft volumetric cyan and teal light rays falling diagonally from the top right corner, faint haze, subtle film grain, cinematic and premium. No objects, no people, no shapes, no text, no letters, no logos. Mostly dark, calm, lots of empty space.",
+    "previous_higgsfield_id": "a3710845-7793-4f25-9628-f8ee44684393",
+    "quality": "2K, Unlimited on higgsfield.ai"
   },
   {
     "file": "imagery/mood/waves.webp",
     "job": "mood",
     "size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "source_size": [
-      896,
-      1120
+      1792,
+      2240
     ],
     "model": "gpt_image_2_6",
-    "date": "2026-11-24",
-    "higgsfield_id": "0af90c43-c186-4d15-ad16-cf7963ff38b8",
-    "prompt": "Pure abstract background, deep black with slow flowing silky light waves in cyan and teal across the middle, soft focus, subtle grain, premium and minimal. No objects, no people, no shapes, no text, no letters, no logos. Dark top and bottom areas."
+    "date": "2026-12-12",
+    "higgsfield_id": "eb8d4243-41fe-4728-87ba-b026497e1326",
+    "prompt": "Pure abstract background, deep black with slow flowing silky light waves in cyan and teal across the middle, soft focus, subtle grain, premium and minimal. No objects, no people, no shapes, no text, no letters, no logos. Dark top and bottom areas.",
+    "previous_higgsfield_id": "0af90c43-c186-4d15-ad16-cf7963ff38b8",
+    "quality": "2K, Unlimited on higgsfield.ai"
   }
 ]

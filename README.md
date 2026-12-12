@@ -9,7 +9,7 @@ Every other copy (Figma, the claude.ai design system, each repo's `DESIGN.md`, `
 
 ```bash
 npm i github:Ekinoxis-evm/brand          # latest
-npm i github:Ekinoxis-evm/brand#v0.1.7   # pinned (recommended)
+npm i github:Ekinoxis-evm/brand#v0.1.8   # pinned (recommended)
 ```
 
 ```js
@@ -130,10 +130,12 @@ Every image follows the same rules: a dark half and a lit half, one teal-cyan li
 
 Images are made on our Higgsfield Plus plan. Every Higgsfield image in this repo is listed in `imagery/higgsfield.json` with its model, date, Higgsfield id and the exact prompt, so it can be remade or varied.
 
-- **Model:** GPT Image 2.6, 5:4 for web and reel panels (4:5 or 9:16 when the format needs it).
+- **Model:** GPT Image 2.6. 5:4 for web sections and reel panels, 4:5 for Instagram feed posts and carousels, 9:16 for stories and reel covers.
+- **Where they go:** web sections and heroes, the top panel of reels, and Instagram information posts and carousels (one image per slide, text in the dark half, never over the lit object).
+- **Higgsfield project:** every image here also lives in the Higgsfield project "Ekinoxis brand", in the folders `message`, `scene` and `mood`, at full size.
 - **Base prompt:** "Cinematic low-key photograph of <one object or place>, single thin teal-cyan light from one side, deep black background, desaturated, shallow depth of field, film grain, <lens>. No text, no logos." For mood images: "Pure atmosphere background, deep black with <soft teal light: glow, rays, waves>…, no objects, no text."
-- **Quality:** generate on higgsfield.ai with the plan's Unlimited button (2K, 2240×1792). Through the MCP each image costs credits and comes out at 1120×896 (most of the current set; `source_size` in the index). Remake a 1120px image at 2K before using it full-screen.
-- **Add one:** export webp, at most 1600px on the long side, quality 80, into the right job folder, and add its entry to `imagery/higgsfield.json`. Video: Seedance, from one of these stills as the first frame, 5 s, silent, nearly still camera, no cuts, no particles or flares.
+- **Quality:** generate on higgsfield.ai with the plan's Unlimited button (Medium quality, 2K: 2240×1792 at 5:4). Through the MCP each image costs credits and comes out at 1120×896, too small for a full-screen hero. Every image in this repo is 2K (`source_size` in the index).
+- **Add one:** export webp, at most 2240px on the long side, quality 80, into the right job folder, and add its entry to `imagery/higgsfield.json`. Video: Seedance, from one of these stills as the first frame, 5 s, silent, nearly still camera, no cuts, no particles or flares.
 
 ## Icons and third-party logos
 
@@ -154,9 +156,9 @@ The same in Spanish and English.
 
 | Copy | Status |
 |---|---|
-| `company/ekinoxisweb` | On this package (v0.1.6), live. Bump to v0.1.7 to get the new imagery |
+| `company/ekinoxisweb` | On this package (v0.1.6), live. Bump to v0.1.8 to get the 2K imagery |
 | `company/ekinoxisweb/public/brand/` | Synced from this package by `npm run brand:sync` |
-| `marketing` (`remotion/`, `produccion/ads/`, `DESIGN.md`) | On this package (v0.1.7) since 25 Nov: colors and corners come from here. `marketing/DESIGN.md` keeps only marketing rules (reels, covers, captions). `marketing/design-system/` is the old blue kit, kept as history |
+| `marketing` (`remotion/`, `produccion/ads/`, `DESIGN.md`) | On this package (v0.1.8) since 25 Nov: colors and corners come from here. `marketing/DESIGN.md` keeps only marketing rules (reels, covers, captions). `marketing/design-system/` is the old blue kit, kept as history |
 | `company/design-system` | Stale (blue, 25 Aug, no git). Retire |
-| claude.ai design system `Cwh4Z8bwcXScrE91H4rtT3` | Tokens synced to v0.1.5 (v0.1.6 and v0.1.7 change no tokens). Imagery from v0.1.7 not added yet |
-| Figma [Ekinoxis Brand](https://www.figma.com/design/HpSpJntFKFAHG1AEZS4my4) | Tokens synced to v0.1.5 (variables, text styles, 20 logo components). Imagery from v0.1.7 not added yet |
+| claude.ai design system `Cwh4Z8bwcXScrE91H4rtT3` | Tokens synced to v0.1.5 (v0.1.6 and v0.1.7 change no tokens). Imagery from v0.1.7+ not added yet |
+| Figma [Ekinoxis Brand](https://www.figma.com/design/HpSpJntFKFAHG1AEZS4my4) | Tokens synced to v0.1.5 (variables, text styles, 20 logo components). Imagery from v0.1.7+ not added yet |
